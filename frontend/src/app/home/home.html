@@ -1,0 +1,65 @@
+<body class="selection:bg-indigo-300 selection:text-gray-900">
+
+    <div class="iphone-frame">
+        <div class="notch"></div>
+        <div class="content-area">
+            
+            <!-- Header -->
+            <header class="header">
+                <h1>My Tasks</h1>
+                <p>Aesthetic mockup | Focus on design</p>
+            </header>
+
+            <!-- Input Form for New Tasks (Static) -->
+            <div class="glass-card">
+                <input 
+                    type="text" 
+                    id="task-input" 
+                    placeholder="This input is for design only."
+                >
+                <button 
+                    class="add-button"
+                    aria-label="Add Task"
+                >
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M12 4v16m-8-8h16"></path></svg>
+                </button>
+            </div>
+            
+            <!-- Task List (Static Mockup Data) -->
+            <ul id="task-list" class="task-list">
+                
+                <!-- INCOMPLETE Task 1 -->
+                <li class="task-item task-incomplete">
+                    <div class="task-item-content">
+                        <!-- Toggle Button: Incomplete State -->
+                        <button class="toggle-button"></button>
+                        <!-- Task Text -->
+                        <span class="task-text">
+                        </span>
+                    </div>
+                </li>
+                <!-- COMPLETED Task 1 -->
+                <li class="task-item task-completed">
+                    <div class="task-item-content">
+                        <!-- Toggle Button: Completed State -->
+                        <button class="toggle-button">
+                             <!-- Checkmark SVG -->
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+                        </button>
+                        <!-- Task Text -->
+                        <span class="task-text">
+                        </span>
+                    </div>
+                </li>
+
+
+            </ul>
+        </div>
+        
+        <!-- Bottom Home Bar (Visual Detail) -->
+        <div class="home-bar-container">
+            <div class="home-bar"></div>
+        </div>
+    </div>
+    
+</body>
